@@ -191,3 +191,7 @@ Contributions are welcome. Read [CONTRIBUTING.md](./CONTRIBUTING.md) before you 
 ## License
 
 [MIT](./LICENSE)
+
+## Openstead Studio
+
+See the [Openstead Studio setup guide](openstead/README.md) for local Studio configuration.
